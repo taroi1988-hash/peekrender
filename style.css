@@ -7,3 +7,4 @@ h2 { font-size: 1.25rem; margin: 2.75rem 0 .5rem; padding-top: 1.25rem; border-t
 p, li { max-width: 62ch } li { margin: .3rem 0 }
 a { color: var(--link) } nav { margin-bottom: 3rem; display: flex; gap: 1.25rem }
 .sub { color: var(--sub) }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 13px/1.55 ui-monospace, Menlo, monospace }
